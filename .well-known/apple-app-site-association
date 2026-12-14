@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2R8RBBLC95.com.eververselabs.restorationsolitaire"],
+        "components": [
+          { "/": "/play", "comment": "Opens Restoration Solitaire" },
+          { "/": "/play/*", "comment": "Opens a room, today's deal or a painting in Restoration Solitaire" }
+        ]
+      }
+    ]
+  }
+}
