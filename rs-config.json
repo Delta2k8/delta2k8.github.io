@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "ads": {
+    "inter": { "on": true, "every": 2, "graceHands": 3, "sessionGraceSec": 120, "minGapSec": 120, "perHour": 4, "perDay": 20, "postBuyMin": 10, "postRewardedMin": 3, "payerEvery": 4, "payerDays": 30, "firstDayHours": 24 }
+  },
+  "club": { "coins": 300, "hints": 2, "lookDays": 30 },
+  "randomItems": { "offCountries": ["BR", "KR"] },
+  "crate": { "on": true, "pity": 10 },
+  "picks": { "on": true, "maxPerFloor": 3 },
+  "deals": { "randomShare": 0.5 }
+}
